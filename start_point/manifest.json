@@ -1,14 +1,14 @@
 {
-  "display_name": "Go 1.27.4, testing",
+  "display_name": "Go 1.27.5, testing",
   "language": [
     "Go",
-    "1.27.4"
+    "1.27.5"
   ],
   "test_framework": [
     "testing",
     ""
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/go_testing:7d39725@sha256:8af5f1e69ee6ddba0f0e0762549b46de7f13f1fec6ed1504aafd4a5060396612",
+  "image_name": "ghcr.io/cyber-dojo-languages/go_testing:71ca8fe@sha256:6ed031c87fafde6be7ca5ca5e9359087d79114242ed347dfa0d4cce489f6387f",
   "visible_filenames": [
     "hiker_test.go",
     "hiker.go",
